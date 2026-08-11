@@ -19,7 +19,6 @@ IT Support professional in Accra, Ghana, transitioning into **Cloud & DevOps Eng
 | [Hedge ID Finder](https://github.com/ekafui07/Hedge-ID-Finder) | Browser-based fuzzy-matching tool for reconciling pension records against a master ID list |
 | [AI-Powered AWS Quiz](https://github.com/ekafui07/aws_quiz) | Client-side quiz app that turns uploaded exam-dump PDFs into structured practice questions via the Gemini API |
 | [Parental Control Tool](https://github.com/ekafui07/Parental-Control-tool) | Windows service (C#/.NET) for multi-layered content filtering and bypass prevention |
-| [Hedge Duplicate Name Finder](https://github.com/ekafui07/duplicate-finder) | Streamlit app for flagging likely duplicate payee names via fuzzy matching |
 
 ## Connect
 
