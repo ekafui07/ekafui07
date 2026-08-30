@@ -7,7 +7,7 @@ IT Support professional in Accra, Ghana, transitioning into **Cloud & DevOps Eng
 - ☁️ **AWS Certified Cloud Practitioner** | AWS re/Start Programme graduate
 - 🛠️ Working through [learntocloud.guide](https://learntocloud.guide) — deep in networking fundamentals, shipping cloud projects along the way
 - 🐧 Comfortable in bash/Linux — scripting for real DevOps-style tasks
-- 🤝 Collaborating with a team on **EventCloud**, an AWS serverless event management platform (CloudFront, API Gateway, Cognito, Lambda, DynamoDB, EventBridge, SQS, SES, SNS, S3), owning the React frontend
+
 - 🌍 Based in Accra, Ghana
 
 ## Featured Projects
